@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KYTHOS - Your Life Command System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="logo-svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#3B82F6"/>
+                                <stop offset="50%" style="stop-color:#8B5CF6"/>
+                                <stop offset="100%" style="stop-color:#F59E0B"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Stylized K logo -->
+                        <path d="M20 20 L20 80 M20 50 L50 20 M20 50 L50 80" stroke="url(#logoGradient)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <path d="M60 30 L80 30 L80 70 L60 70 Z" fill="url(#logoGradient)" opacity="0.8"/>
+                    </svg>
+                </div>
+                <span class="logo-text">KYTHOS</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#vision" class="nav-link">Vision</a>
+                <a href="#integration" class="nav-link">Integration</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button class="btn-primary nav-cta">Join Waitlist</button>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i>
+                    <span>The Future of Life Management</span>
+                </div>
+                <h1 class="hero-title">
+                    Your Life. 
+                    <span class="gradient-text">One Command System.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    KYTHOS is the ultimate life-command system for leaders, educators, and entrepreneurs. 
+                    Unite your professional, personal, and spiritual priorities into one cohesive operating system.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Apps Replaced</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Mission Aligned</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Possibilities</div>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <button class="btn-primary btn-large">
+                        <i class="fas fa-play"></i>
+                        Get Early Access
+                    </button>
+                    <button class="btn-secondary btn-large">
+                        <i class="fas fa-video"></i>
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-mockup">
+                    <div class="mockup-screen">
+                        <div class="mockup-header">
+                            <div class="mockup-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="mockup-title">KYTHOS Dashboard</div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="dashboard-preview">
+                                <div class="dash-card">
+                                    <div class="dash-icon">📋</div>
+                                    <div class="dash-info">
+                                        <div class="dash-title">Today's Focus</div>
+                                        <div class="dash-subtitle">3 priorities aligned</div>
+                                    </div>
+                                </div>
+                                <div class="dash-card">
+                                    <div class="dash-icon">🎯</div>
+                                    <div class="dash-info">
+                                        <div class="dash-title">Mission Progress</div>
+                                        <div class="dash-subtitle">78% complete</div>
+                                    </div>
+                                </div>
+                                <div class="dash-card">
+                                    <div class="dash-icon">⚡</div>
+                                    <div class="dash-info">
+                                        <div class="dash-title">Energy Sync</div>
+                                        <div class="dash-subtitle">Optimal flow</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem" id="problem">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">The Chaos of Modern Life</h2>
+                <p class="section-subtitle">
+                    You're living across a dozen disconnected apps. Your vision scattered, your purpose diluted.
+                </p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">📱</div>
+                    <h3>App Overload</h3>
+                    <p>Switching between 12+ apps daily, losing context and momentum with every transition.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">🔀</div>
+                    <h3>Disconnected Systems</h3>
+                    <p>Your calendar doesn't talk to your notes. Your projects don't align with your mission.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">📧</div>
+                    <h3>Inbox-Driven Life</h3>
+                    <p>Living reactively, driven by notifications instead of your deepest priorities.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-icon">⚖️</div>
+                    <h3>Work-Life Blur</h3>
+                    <p>Professional, personal, and spiritual priorities compete instead of complement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">One System. <span class="gradient-text">Infinite Clarity.</span></h2>
+                <p class="section-subtitle">
+                    KYTHOS bridges the gap between vision and execution, creating an intelligent rhythm of work and life.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Mission-Centered Intelligence</h3>
+                    <p>Every task, meeting, and decision is anchored to your core mission, not your inbox.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Seamless Synchronization</h3>
+                    <p>Projects, calendars, notes, habits, and finances move together in perfect harmony.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Adaptive Learning</h3>
+                    <p>The system learns how you think and structures how you plan, evolving with your rhythm.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Universal Integration</h3>
+                    <p>Works with Microsoft 365, Google Workspace, and all the tools you already love.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-compass"></i>
+                    </div>
+                    <h3>Intentional Living</h3>
+                    <p>Move from reactive to proactive, from scattered to focused, from busy to purposeful.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3>Holistic Approach</h3>
+                    <p>Classroom, boardroom, or prayer room - your entire life has place, priority, and purpose.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision" id="vision">
+        <div class="container">
+            <div class="vision-content">
+                <div class="vision-text">
+                    <h2 class="vision-title">Analog Clarity. <span class="gradient-text">Digital Intelligence.</span></h2>
+                    <p class="vision-description">
+                        KYTHOS represents the convergence of timeless wisdom and cutting-edge technology. 
+                        It's not another productivity tool—it's a personalized operating system that helps you 
+                        live intentionally, lead effectively, and never lose sight of why you're doing what you do.
+                    </p>
+                    <div class="vision-features">
+                        <div class="vision-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Unify scattered priorities into one coherent system</span>
+                        </div>
+                        <div class="vision-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Bridge the gap between daily tasks and life purpose</span>
+                        </div>
+                        <div class="vision-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Create sustainable rhythms that honor your values</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary btn-large">
+                        <i class="fas fa-rocket"></i>
+                        Join the Revolution
+                    </button>
+                </div>
+                <div class="vision-visual">
+                    <div class="system-diagram">
+                        <div class="diagram-center">
+                            <div class="center-node">
+                                <div class="node-icon">🎯</div>
+                                <div class="node-label">Your Mission</div>
+                            </div>
+                        </div>
+                        <div class="diagram-rings">
+                            <div class="ring ring-1">
+                                <div class="ring-node" style="--angle: 0deg">
+                                    <div class="node-icon">📅</div>
+                                    <div class="node-label">Calendar</div>
+                                </div>
+                                <div class="ring-node" style="--angle: 60deg">
+                                    <div class="node-icon">📋</div>
+                                    <div class="node-label">Projects</div>
+                                </div>
+                                <div class="ring-node" style="--angle: 120deg">
+                                    <div class="node-icon">📝</div>
+                                    <div class="node-label">Notes</div>
+                                </div>
+                                <div class="ring-node" style="--angle: 180deg">
+                                    <div class="node-icon">💡</div>
+                                    <div class="node-label">Habits</div>
+                                </div>
+                                <div class="ring-node" style="--angle: 240deg">
+                                    <div class="node-icon">💰</div>
+                                    <div class="node-label">Finances</div>
+                                </div>
+                                <div class="ring-node" style="--angle: 300deg">
+                                    <div class="node-icon">🔮</div>
+                                    <div class="node-label">Reflection</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration Section -->
+    <section class="integration" id="integration">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Seamless Integration</h2>
+                <p class="section-subtitle">
+                    KYTHOS works with the tools you already love, enhancing rather than replacing your workflow.
+                </p>
+            </div>
+            <div class="integration-grid">
+                <div class="integration-card">
+                    <div class="integration-logo">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3>Microsoft 365</h3>
+                    <p>Deep integration with Outlook, Teams, and Office suite.</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-logo">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3>Google Workspace</h3>
+                    <p>Seamless sync with Gmail, Calendar, and Drive.</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-logo">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Devices</h3>
+                    <p>Native apps that travel with you everywhere.</p>
+                </div>
+                <div class="integration-card">
+                    <div class="integration-logo">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Services</h3>
+                    <p>Secure, reliable, and always accessible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Life?</h2>
+                <p class="cta-subtitle">
+                    Join thousands of leaders, educators, and entrepreneurs who are taking control of their digital destiny.
+                </p>
+                <div class="cta-form">
+                    <input type="email" placeholder="Enter your email address" class="cta-input" id="emailInput">
+                    <button type="submit" class="btn-primary" onclick="joinWaitlist()">
+                        <i class="fas fa-rocket"></i>
+                        Join Waitlist
+                    </button>
+                </div>
+                <div class="cta-note">
+                    <i class="fas fa-lock"></i>
+                    <span>Your email is safe with us. No spam, ever.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" class="logo-svg">
+                                <defs>
+                                    <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#3B82F6"/>
+                                        <stop offset="50%" style="stop-color:#8B5CF6"/>
+                                        <stop offset="100%" style="stop-color:#F59E0B"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M20 20 L20 80 M20 50 L50 20 M20 50 L50 80" stroke="url(#footerLogoGradient)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                <path d="M60 30 L80 30 L80 70 L60 70 Z" fill="url(#footerLogoGradient)" opacity="0.8"/>
+                            </svg>
+                        </div>
+                        <span class="footer-logo-text">KYTHOS</span>
+                    </div>
+                    <p class="footer-description">
+                        The convergence of analog clarity and digital intelligence. 
+                        A personalized operating system for intentional living.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#integration">Integration</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#roadmap">Roadmap</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#blog">Blog</a>
+                        <a href="#careers">Careers</a>
+                        <a href="#press">Press</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#help">Help Center</a>
+                        <a href="#community">Community</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#status">Status</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 KYTHOS. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

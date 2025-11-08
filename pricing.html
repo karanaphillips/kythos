@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - KYTHOS | Your Life Command System</title>
+    <meta name="description" content="Choose the perfect KYTHOS plan for your needs. Individual and team pricing with monthly and annual options.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="pricing.css">
+    
+    <!-- Meta Tags -->
+    <meta property="og:title" content="KYTHOS Pricing - Your Life Command System">
+    <meta property="og:description" content="Choose the perfect KYTHOS plan for your needs. Individual and team pricing with monthly and annual options.">
+    <meta property="og:image" content="/assets/kythos-og-pricing.png">
+    <meta property="og:url" content="https://kythos.com/pricing">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg class="logo-svg" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#3B82F6"/>
+                                <stop offset="50%" style="stop-color:#8B5CF6"/>
+                                <stop offset="100%" style="stop-color:#F59E0B"/>
+                            </linearGradient>
+                        </defs>
+                        <circle cx="25" cy="25" r="20" fill="url(#logoGradient)"/>
+                        <path d="M15 20 L25 30 L35 15" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="25" cy="25" r="3" fill="white"/>
+                    </svg>
+                </div>
+                <span class="logo-text">KYTHOS</span>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="index.html#features" class="nav-link">Features</a>
+                <a href="index.html#vision" class="nav-link">Vision</a>
+                <a href="index.html#integration" class="nav-link">Integrations</a>
+                <a href="pricing.html" class="nav-link active">Pricing</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#cta" class="btn-primary nav-cta">
+                    <i class="fas fa-rocket"></i>
+                    Start Free Trial
+                </a>
+            </div>
+            
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pricing-hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>30-day free trial • No credit card required</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Simple, <span class="gradient-text">Transparent</span> Pricing
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Choose the perfect plan to unlock your life's command center. Start free, scale as you grow.
+                </p>
+                
+                <!-- Billing Toggle -->
+                <div class="billing-toggle">
+                    <span class="toggle-label">Monthly</span>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="billingToggle" class="toggle-input">
+                        <label for="billingToggle" class="toggle-slider">
+                            <span class="toggle-button"></span>
+                        </label>
+                    </div>
+                    <span class="toggle-label">
+                        Annual
+                        <span class="savings-badge">Save 20%</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Elements -->
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles"></div>
+        </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section class="pricing-plans">
+        <div class="container">
+            <div class="plans-grid">
+                
+                <!-- Individual Plan -->
+                <div class="pricing-card individual" data-plan="individual">
+                    <div class="card-header">
+                        <div class="plan-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="plan-name">Individual</h3>
+                        <p class="plan-description">Perfect for personal productivity and life management</p>
+                    </div>
+                    
+                    <div class="card-pricing">
+                        <div class="price-display">
+                            <span class="currency">$</span>
+                            <span class="price monthly-price">9</span>
+                            <span class="price annual-price" style="display: none;">7</span>
+                            <span class="period monthly-period">/month</span>
+                            <span class="period annual-period" style="display: none;">/month</span>
+                        </div>
+                        <div class="annual-savings" style="display: none;">
+                            Billed annually ($84/year)
+                        </div>
+                    </div>
+                    
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited projects & tasks</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>AI-powered insights</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Calendar integration</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Goal tracking & analytics</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Mobile & desktop apps</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Email support</span>
+                        </div>
+                    </div>
+                    
+                    <button class="plan-cta">
+                        <i class="fas fa-rocket"></i>
+                        Start Free Trial
+                    </button>
+                </div>
+
+                <!-- Team Plan -->
+                <div class="pricing-card team popular" data-plan="team">
+                    <div class="popular-badge">
+                        <i class="fas fa-crown"></i>
+                        Most Popular
+                    </div>
+                    
+                    <div class="card-header">
+                        <div class="plan-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="plan-name">Team</h3>
+                        <p class="plan-description">Ideal for teams, families, and collaborative workspaces</p>
+                    </div>
+                    
+                    <div class="card-pricing">
+                        <div class="price-display">
+                            <span class="currency">$</span>
+                            <span class="price monthly-price">24</span>
+                            <span class="price annual-price" style="display: none;">19</span>
+                            <span class="period monthly-period">/month</span>
+                            <span class="period annual-period" style="display: none;">/month</span>
+                        </div>
+                        <div class="plan-users">Up to 5 users</div>
+                        <div class="annual-savings" style="display: none;">
+                            Billed annually ($228/year)
+                        </div>
+                    </div>
+                    
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Everything in Individual</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Team collaboration tools</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Shared workspaces</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Advanced analytics</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Team performance insights</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Priority support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Admin dashboard</span>
+                        </div>
+                    </div>
+                    
+                    <button class="plan-cta popular-cta">
+                        <i class="fas fa-rocket"></i>
+                        Start Free Trial
+                    </button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="pricing-card enterprise" data-plan="enterprise">
+                    <div class="card-header">
+                        <div class="plan-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="plan-name">Enterprise</h3>
+                        <p class="plan-description">Custom solutions for large organizations</p>
+                    </div>
+                    
+                    <div class="card-pricing">
+                        <div class="price-display">
+                            <span class="custom-price">Custom</span>
+                        </div>
+                        <div class="plan-users">Unlimited users</div>
+                    </div>
+                    
+                    <div class="card-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Everything in Team</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>SSO & advanced security</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Custom integrations</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Dedicated success manager</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>24/7 phone support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Custom onboarding</span>
+                        </div>
+                    </div>
+                    
+                    <button class="plan-cta enterprise-cta">
+                        <i class="fas fa-phone"></i>
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Comparison -->
+    <section class="features-comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Complete Feature Comparison</h2>
+                <p class="section-subtitle">See what's included in each plan</p>
+            </div>
+            
+            <div class="comparison-table">
+                <div class="table-header">
+                    <div class="feature-column">Features</div>
+                    <div class="plan-column">Individual</div>
+                    <div class="plan-column popular">Team</div>
+                    <div class="plan-column">Enterprise</div>
+                </div>
+                
+                <!-- Core Features -->
+                <div class="feature-category">
+                    <h4 class="category-title">Core Features</h4>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Unlimited Projects & Tasks</span>
+                    </div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>AI-Powered Insights</span>
+                    </div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Calendar Integration</span>
+                    </div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <!-- Collaboration Features -->
+                <div class="feature-category">
+                    <h4 class="category-title">Collaboration</h4>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Team Workspaces</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Real-time Collaboration</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Team Analytics</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <!-- Enterprise Features -->
+                <div class="feature-category">
+                    <h4 class="category-title">Enterprise</h4>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>SSO & Advanced Security</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Custom Integrations</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+                
+                <div class="feature-row">
+                    <div class="feature-name">
+                        <span>Dedicated Success Manager</span>
+                    </div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-unavailable"><i class="fas fa-times"></i></div>
+                    <div class="feature-check"><i class="fas fa-check"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Got questions? We've got answers.</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I change plans at any time?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! You can upgrade, downgrade, or cancel your plan at any time. Changes take effect immediately, and you'll be prorated for any billing differences.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Is there a free trial?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! All plans come with a 30-day free trial. No credit card required to start. Experience the full power of KYTHOS risk-free.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What payment methods do you accept?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and wire transfers for enterprise accounts.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I add more users to my team plan?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! You can add additional users to your team plan for $5/user/month (monthly) or $4/user/month (annual). Upgrade to Enterprise for unlimited users.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Is my data secure?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. We use enterprise-grade encryption, regular security audits, and comply with SOC 2 Type II standards. Your data is always protected.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer refunds?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day money-back guarantee. If you're not completely satisfied within the first 30 days, we'll refund your payment in full.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Life?</h2>
+                <p class="cta-subtitle">Join thousands of professionals who have unlocked their potential with KYTHOS</p>
+                
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large cta-button" data-plan="individual">
+                        <i class="fas fa-rocket"></i>
+                        Start Individual Trial
+                    </button>
+                    <button class="btn-primary btn-large cta-button" data-plan="team">
+                        <i class="fas fa-users"></i>
+                        Start Team Trial
+                    </button>
+                </div>
+                
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <i class="fas fa-clock"></i>
+                        <span>30-day free trial</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-credit-card"></i>
+                        <span>No credit card required</span>
+                    </div>
+                    <div class="cta-feature">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg class="logo-svg" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="footerLogoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#3B82F6"/>
+                                        <stop offset="50%" style="stop-color:#8B5CF6"/>
+                                        <stop offset="100%" style="stop-color:#F59E0B"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="25" cy="25" r="20" fill="url(#footerLogoGradient)"/>
+                                <path d="M15 20 L25 30 L35 15" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="25" cy="25" r="3" fill="white"/>
+                            </svg>
+                        </div>
+                        <span class="footer-logo-text">KYTHOS</span>
+                    </div>
+                    <p class="footer-description">
+                        The ultimate life-command system for leaders, educators, and entrepreneurs seeking to unify their professional, personal, and spiritual priorities.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#vision">Vision</a>
+                        <a href="#integration">Integrations</a>
+                        <a href="pricing.html">Pricing</a>
+                        <a href="#roadmap">Roadmap</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="#careers">Careers</a>
+                        <a href="#press">Press</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#blog">Blog</a>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <a href="#help">Help Center</a>
+                        <a href="#documentation">Documentation</a>
+                        <a href="#api">API Reference</a>
+                        <a href="#status">Status</a>
+                        <a href="#security">Security</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 KYTHOS. All rights reserved.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="pricing.js"></script>
+</body>
+</html>
